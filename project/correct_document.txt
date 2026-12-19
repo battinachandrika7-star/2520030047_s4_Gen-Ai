@@ -1,0 +1,20 @@
+CUSTOMER SUPPORT RECORD
+Ticket: 48213
+
+Customer name: Ravi Kumar
+Email: ravi.kumar@acme.in
+Phone: +91 98765 43210
+Alternate contact: Anita Sharma, +91 91234 56789
+
+Verification details
+Aadhaar: 2345 6789 0123
+PAN: ABCDE1234F
+
+Payment
+Refund to card 4111 1111 1111 1111.
+
+Integration note
+The billing service key is sk-test9f8a7b6c5d4e3f2a1b. Rotate it after the refund.
+
+Complaint
+The customer was charged twice for the same order and asks for a refund.
